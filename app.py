@@ -14,7 +14,7 @@ from agents.executor import execute_plan
 # =========================================================
 
 st.set_page_config(
-    page_title="DataWise AI | Analytics",
+    page_title="INSIGHTFORGE AI | Analytics",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -402,7 +402,7 @@ def make_empty_state():
         margin-top:22px;
     ">
         <div style="font-size:46px;">📊</div>
-        <h2 style="color:#111827;margin:12px 0 8px;">Welcome to DataWise AI</h2>
+        <h2 style="color:#111827;margin:12px 0 8px;">Welcome to InsightForge AI</h2>
         <p style="color:#64748B;margin:0;">
             Turn your raw data into clear, actionable business insights.
         </p>
@@ -418,7 +418,7 @@ def make_empty_state():
 # =========================================================
 
 with st.sidebar:
-    st.markdown("# 📊 DATAWISE AI")
+    st.markdown("# 📊 INSIGHTFORGE AI")
     st.caption("INTELLIGENT DATA ANALYTICS")
     st.divider()
 
@@ -467,7 +467,7 @@ with st.sidebar:
         """, unsafe_allow_html=True)
 
     st.divider()
-    st.caption("DataWise AI | Multi-Agent Analytics")
+    st.caption("INSIGHTFORGE AI | Multi-Agent Analytics")
 
 
 # =========================================================
@@ -1440,7 +1440,7 @@ elif page == "Visual Analytics":
                     "responsive": True,
                     "toImageButtonOptions": {
                         "format": "png",
-                        "filename": "datawise_visualization",
+                        "filename": "insightforge_visualization",
                         "height": 900,
                         "width": 1400,
                         "scale": 2
@@ -1557,7 +1557,7 @@ elif page == "AI Data Assistant":
             <div style="background:linear-gradient(135deg,#102A56,#1D4ED8);
                         border-radius:18px;padding:22px;color:white;">
                 <div style="font-size:11px;font-weight:700;letter-spacing:1px;
-                            color:#BFDBFE;">DATAWISE INTELLIGENCE</div>
+                            color:#BFDBFE;">INSIGHTFORGE INTELLIGENCE</div>
                 <div style="font-size:23px;font-weight:800;margin-top:8px;">
                     Understand your data.
                 </div>
@@ -1885,7 +1885,7 @@ elif page == "Agent Monitor":
                     gap:16px;flex-wrap:wrap;">
             <div>
                 <div style="font-size:10px;font-weight:800;letter-spacing:1.5px;
-                            color:#C7D2FE;">DATAWISE AI&nbsp; / &nbsp;OBSERVABILITY</div>
+                            color:#C7D2FE;">INSIGHTFORGE AI&nbsp; / &nbsp;OBSERVABILITY</div>
                 <div style="font-size:25px;font-weight:800;margin-top:8px;">
                     Multi-Agent Operations
                 </div>
@@ -2132,10 +2132,11 @@ elif page == "Agent Monitor":
         st.download_button(
             "⬇️ Download execution history",
             history_df.to_csv(index=False).encode("utf-8"),
-            "datawise_execution_history.csv",
+            "insightforge_execution_history.csv",
             "text/csv",
             key="download_agent_audit_history"
         )
     else:
         st.info("No execution history yet. Completed analyses will be recorded here.")
+
 
