@@ -59,6 +59,11 @@ InsightForge-AI/
 ## Project Status
 
 Core application development and functional testing completed. Deployment preparation is in progress.
+## Live Demo
+
+[Launch InsightForge AI](https://insightforge-ai-sahoudufjn2oyh8pzkvjlk.streamlit.app/)
+
+
 
 ## Author
 
